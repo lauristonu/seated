@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SEATED</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=Jost:wght@400;500;600&display=swap");
+
+      :root {
+        --bg: #0f0d0b;
+        --surface: #1a1612;
+        --surface-raised: #221d18;
+        --card-professional: #1a2318;
+        --card-friendship: #1e1820;
+        --card-dating: #221416;
+        --gold: #c9a84c;
+        --cream: #f7f5f0;
+        --muted: #7a7074;
+        --sand: #e1ddd4;
+        color: var(--cream);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        background: var(--bg);
+        color: var(--cream);
+        position: relative;
+      }
+
+      /* Warm linen-like grain (barely visible depth) */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        opacity: 0.03;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        mix-blend-mode: soft-light;
+      }
+
+      #root {
+        width: 100%;
+        position: relative;
+        z-index: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./main.jsx"></script>
+  </body>
+</html>
